@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Головна</title>
+</head>
+<body>
+    <div id="cubes" style="display: flex;">
+<div id="cube">Контакти <br>telegram: @oeucz <br> github: SuperStudiosSwix </div>
+<div id="cube">Соцмережі: <br> telegram: @SuperStudioss <br> TikTok: super.studios.official</div>
+<div id="cube">test3</div>
+</div>
+
+ <header id="TheHead">Головна <a  href="index.html" id="site1">про мене</a></header>   
+ <style>
+    body {
+        background-color: rgb(29, 28, 28);
+    }
+#cubes {
+    top: 40px;
+    gap: 10px;
+    display: flex;
+    padding: 25px;
+    transition: transform 0.5s ease;
+}
+
+#cubes:hover {
+    animation: gap 2s infinite alternate;
+    transform: scale(1.2);
+}
+
+#cube {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: aliceblue;
+    width: 200px;
+    height: 250px;
+    text-align: center;
+    position: relative;
+    left: 330px;
+    top: 120px;
+    border-radius: 10px;
+    display: grid;
+    box-shadow: 5px 5px 5px 5px rgba(0, 0, 0, 0.5), -5px 5px 5px 5px rgba(0, 0, 0, 0.5);
+    
+}
+
+
+    #TheHead {
+        background-color: rgb(10, 10, 10);
+        font-size: 190%;
+        color: rgb(255, 255, 255);
+        position: absolute;
+        width: 99%;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-decoration: none;
+        margin-right: 8px;
+        display: grid;
+        border-radius: 10px;
+        top: 0px;
+    }
+    a {
+        color: rgb(255, 255, 255);
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        font-style: oblique;
+        text-decoration: none;
+    }
+    a:hover {
+        animation: hover 3s infinite ease-in-out;
+    }
+    @keyframes hover {
+        0% {color: rgb(191, 241, 243);}
+        100% {color: blueviolet;}
+    }
+    @keyframes gap {
+        from {gap: 1%;}
+        to {gap: 5%;}
+        
+    }
+ </style>
+</body>
+</html>
